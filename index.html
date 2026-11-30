@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>國小六上綜合活動｜三單元動畫重點整理</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-soft: #263348;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent-1: #38bdf8;
+      --accent-2: #fbbf24;
+      --accent-3: #34d399;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 60%, #090e1a 100%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 3.5rem 1.5rem 2.25rem;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .quick-nav a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .quick-nav a:hover {
+      transform: translateY(-2px);
+      background: var(--surface-soft);
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem 4rem;
+      display: grid;
+      gap: 2.25rem;
+    }
+
+    .unit-card {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    .unit-header {
+      padding: 1.5rem 1.75rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .unit-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .unit-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.3rem 0.75rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #0f172a;
+    }
+
+    .u1 .unit-num { background: var(--accent-1); }
+    .u2 .unit-num { background: var(--accent-2); }
+    .u3 .unit-num { background: var(--accent-3); }
+
+    .unit-header h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+    }
+
+    .unit-meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .video-wrap {
+      background: #000;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #000;
+    }
+
+    .unit-body {
+      padding: 1.4rem 1.75rem 1.75rem;
+    }
+
+    .unit-summary {
+      color: var(--muted);
+      margin-bottom: 1.1rem;
+      font-size: 0.98rem;
+    }
+
+    .chapters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .chapter {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 0.75rem 0.9rem;
+    }
+
+    .chapter strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 0.2rem;
+      color: #f8fafc;
+    }
+
+    .chapter span {
+      display: block;
+      font-size: 0.83rem;
+      color: #94a3b8;
+    }
+
+    .unit-quiz {
+      padding: 1rem clamp(1rem, 4vw, 1.75rem);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .unit-quiz summary {
+      padding: 0.5rem 0;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .unit-quiz h3 {
+      margin: 1rem 0 0.75rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .quiz-question {
+      margin-bottom: 0.75rem;
+      padding: 1rem;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .quiz-question fieldset {
+      min-inline-size: 0;
+      border: 0;
+    }
+
+    .quiz-question legend {
+      max-width: 100%;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .quiz-question label {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      padding: 0.35rem 0;
+      cursor: pointer;
+    }
+
+    .quiz-question button {
+      margin-top: 0.6rem;
+      padding: 0.45rem 0.8rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface-soft);
+      color: var(--text);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .quiz-question output {
+      display: block;
+      white-space: pre-line;
+    }
+
+    .quiz-question output:not(:empty) {
+      margin-top: 0.75rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer {
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.875rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">國小六年級上學期｜綜合活動</div>
+    <h1>三單元電影感動畫重點整理</h1>
+    <p>整合單元一《生命萬花筒》、單元二《合作我最行》與單元三《永續服務情》三部動畫重點影片，搭配國語旁白與同步字幕，方便課堂播放與複習。</p>
+    <nav class="quick-nav" aria-label="單元快速導覽">
+      <a href="#unit1">單元一：生命萬花筒</a>
+      <a href="#unit2">單元二：合作我最行</a>
+      <a href="#unit3">單元三：永續服務情</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="unit1" class="unit-card u1">
+      <div class="unit-header">
+        <div class="unit-title-group">
+          <span class="unit-num">單元一</span>
+          <h2>生命萬花筒</h2>
+        </div>
+        <span class="unit-meta">16:9 電影動畫｜國語旁白＋同步字幕</span>
+      </div>
+      <div class="video-wrap">
+        <video controls preload="metadata" playsinline poster="./posters/unit1.jpg">
+          <source src="./videos/unit1.mp4" type="video/mp4" />
+          您的瀏覽器不支援 HTML5 影片播放。
+        </video>
+      </div>
+      <details class="unit-quiz">
+        <summary>互動練習（20 題）</summary>
+        <h3>中等題｜第 1–15 題</h3>
+        <form class="quiz-question" data-correct="④" data-explanation="課文以女王頭說明岩石會長期受到自然風化而改變。" data-pages="第 10 頁">
+          <fieldset>
+            <legend>1. 課文的野柳女王頭案例中，岩石形成特殊造型的主要作用是什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 岩石經由遊客長期磨平</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 海水退去才露出人工雕刻</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 地震使岩石一次成形</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 岩石長期受到自然風化</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="紋白蝶先孵化成幼蟲，結蛹後再羽化成成蟲。" data-pages="第 20 頁">
+          <fieldset>
+            <legend>2. 課文中的紋白蝶從卵到成蟲，經過哪些階段？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 幼蟲→卵→蛹→成蟲</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 蛹→卵→幼蟲→成蟲</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 卵→幼蟲→蛹→成蟲</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 卵→蛹→幼蟲→成蟲</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="四季和月相會依序反覆出現，其餘組合各含一次性的變化。" data-pages="第 11 頁">
+          <fieldset>
+            <legend>3. 哪一組現象都可用來說明課文所說的「周而復始」？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 月亮圓缺、老樹被移植</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 潮汐漲退、幼蟲羽化</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 四季更替、月亮圓缺</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 四季更替、女王頭頸圍變細</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="人和自然相互影響，也共同依賴地球有限的資源。" data-pages="第 12–13 頁">
+          <fieldset>
+            <legend>4. 「人類是自然萬物的一分子」最接近下列哪種意思？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 自然影響人的生活，人的行為也會改變自然</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 自然變化影響人，但人的行為只影響自己</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 只要人少接觸野生動物，就能不依賴自然</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 人能改變自然，所以自然環境由人決定</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="課文藉未孵化的卵說明生命延續不易，結果不能只歸給照顧者。" data-pages="第 21 頁">
+          <fieldset>
+            <legend>5. 班上細心照顧紋白蝶，仍有卵沒有孵化。這個情形最能說明什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 能否孵化只由照顧的次數決定</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 照顧能提供適當條件，但生命未必都能順利延續</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 沒孵化就表示這一批卵從來沒有生命</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 只要有卵未孵化，就能判定照顧方式全部不對</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="主動安排時間、檢查應帶物品，是自我管理的表現。" data-pages="第 22–23 頁">
+          <fieldset>
+            <legend>6. 哪一件事最能看出自我管理方面的成長？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 以前常忘帶作業，現在會在前一晚檢查書包</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 以前只會打水，現在能游完一趟</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 以前喜歡畫畫，現在也喜歡閱讀</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 以前要踩凳子，現在踮腳就拿得到書</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="家人的支持和她持續訓練，都是轉變的重要條件。" data-pages="第 38 頁">
+          <fieldset>
+            <legend>7. 課文中的郭韋齊從害怕眾人目光到完成單車環島，哪個說法最能解釋這個轉變？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 她等到生活完全沒有困難才練習</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 她主要靠避開人群來累積挑戰經驗</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 她只靠一次成功，就不再需要準備</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 她受到家人鼓勵，也透過訓練逐步挑戰自己</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="養寵物是長期責任，應先確認家人能持續照顧。" data-pages="第 16–17 頁">
+          <fieldset>
+            <legend>8. 家裡正在考慮養狗。哪一項做法最符合課文提到的飼主責任？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先認養，再看生活忙起來時能不能照顧</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先和家人確認長期照顧能力，再決定是否認養</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先安排第一個月的照顧，之後每次臨時找人</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 只要有人願意出錢，就不必先安排日常照顧</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="幼蟲的食物要符合取食需求，也要注意農藥殘留風險。" data-pages="第 18–19 頁">
+          <fieldset>
+            <legend>9. 班上準備餵紋白蝶幼蟲，發現葉子來源不明。現在最適合怎麼做？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 換成外形相近的葉片，照原本的方式餵食</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 選幼蟲最愛吃的葉片，把來源留待登記後確認</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先向老師確認葉片適合取食，也沒有農藥疑慮</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 挑看起來最嫩的葉片，少量餵食以試出偏好</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="舊作品與家人的具體觀察可用來比較不同時期的自己。" data-pages="第 24–25 頁">
+          <fieldset>
+            <legend>10. 小芸想知道自己的個性和興趣跟以前有何不同。哪個做法最能幫她找到證據？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 選出今天最喜歡的活動，用它推測以前的興趣</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 整理最近一次得獎的作品，把得獎當作全部改變</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 問同學覺得她現在像誰，再看同學的童年照片</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 看看不同年紀的作品，再請家人舉出以前和現在的例子</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="遇到人際困境可尋求支持，再採取能改善關係的行動。" data-pages="第 26–27 頁">
+          <fieldset>
+            <legend>11. 阿凱和好友吵架後，一直避開對方，但希望改善關係。依課文的想法，哪個做法可作為下一步？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 重新回想誰先提高音量，用這個結果決定責任</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 請信任的人一起想怎麼開口，再找合適的時機溝通</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 等對方先來道歉，再決定要不要說出自己的感受</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請同學評判誰錯得比較多，讓結論決定是否和好</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="尊重成長差異，避免讓當事人公開說明私事，並關心他的感受。" data-pages="第 28–31 頁">
+          <fieldset>
+            <legend>12. 同學拿阿哲青春期的外貌變化開玩笑，阿哲低頭不說話。你怎麼回應較適合？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 當場請阿哲解釋身體變化，好讓大家明白</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 找出班上也有相同變化的人，請他們公開分享</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先請阿哲學著接受玩笑，再勸大家少說幾句</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請大家停止評論，私下問阿哲需不需要陪伴</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="先理解對方需求並調整環境，可讓他和大家一同參與。" data-pages="第 34–37 頁">
+          <fieldset>
+            <legend>13. 活動場地只有樓梯。坐輪椅的同學說想和大家一起參加。你最適合先怎麼做？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 請人把他和輪椅抬上樓，到場再問他是否方便</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 保留原場地，幫他在教室另外安排一個活動</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 詢問他的需求，和老師確認無障礙動線或可改用的場地</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請他先在樓下等，等主要活動結束再過來</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="這兩筆資料可比較頸圍變化，無法單獨判定每年速度、成因或斷裂時間。" data-pages="第 10 頁">
+          <fieldset>
+            <legend>14. 課文記錄女王頭的頸圍在 2008 年是 138 公分，2025 年是 116 公分。哪個結論得到這兩筆資料支持？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 這段期間量到的頸圍變小了</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 下一次颱風一定會讓女王頭斷裂</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 這段期間每一年都以相同速度變細</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 只要有遊客觸碰，頸圍就會減少同樣多</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="小廷從事件回顧中看見自己也能採取安全行動。" data-pages="第 26 頁">
+          <fieldset>
+            <legend>15. 小廷曾認為自己在追逐時跌倒都是同學害的，後來明白自己也要保護自身安全。這兩種想法的差別是什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 從希望別人提醒自己，轉成認為提醒毫無用處</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 從只看別人的影響，轉向也檢視自己可做的事</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 從覺得遊戲有風險，轉成相信熟悉場所就很安全</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 從在意跌倒的原因，轉成只想追究同學的責任</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <h3>進階題｜第 16–20 題</h3>
+        <form class="quiz-question" data-correct="①" data-explanation="乙案有兼顧兩者的可能，但仍須核對交通、存活和成本。" data-pages="第 14–15 頁">
+          <fieldset>
+            <legend>16. 社區想拓寬道路，老樹位於預定地。甲案最快但須砍樹，乙案須多花時間與經費、可請專家評估保留或移植，丙案維持原路線。若要兼顧交通與老樹生存，哪項判斷最有根據？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先評估乙案的交通成效、樹木存活機會和成本</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 直接定案選乙案，因為可評估移植就代表老樹一定能活</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先採丙案，再以省下的工程費推定交通已能改善</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 先採甲案，再用新樹數量推定老樹相關影響已補回</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="共同調整活動做法並私下確認需求，兼顧參與、學習與尊嚴。" data-pages="第 33–35 頁">
+          <fieldset>
+            <legend>17. 同學看到阿恩上課偶爾不自覺發出聲音，有人認為他故意搗蛋。老師已說明這些聲音不容易控制。哪項處理既能保障上課，又最尊重阿恩？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 請阿恩當眾解釋每次出聲的原因，再由全班決定規則</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先讓阿恩到教室外做同一份作業，等一段時間沒出聲再回來</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 約定每次出聲都由同桌提醒，要求他立即停止</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 和老師討論全班如何在聲音出現時繼續活動，並私下詢問阿恩需要的支持</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="調整體力負擔並保留他喜歡的交流，符合當事人的需求。" data-pages="第 36–37 頁">
+          <fieldset>
+            <legend>18. 第一次陪爺爺散步，他走十多分鐘就想休息，但說很喜歡聊天。下次的目標是讓他能自在接受陪伴。哪個調整最符合觀察？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 取消所有探訪，改成送一件方便他使用的物品</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先問他想散步或坐著聊，若散步就選有座椅的短路線</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 維持原路線，把完成原定時間當作陪伴成效</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 縮短每次聊天時間，將重點改成完成步行距離</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="同時段用相同指標觀察兩處，較能比較和安全直接相關的條件。" data-pages="第 42–43 頁">
+          <fieldset>
+            <legend>19. 小組想比較上學路口兩處過街點，目標是找出安全的走法。哪筆證據最能讓他們評估兩處？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 請熟悉路線的同學回想最順利的一次過街經驗</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 只看其中一處路口的照片，再用相同結論評估另一處</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 在同一時段由老師陪同，從安全位置記錄兩處的視線遮擋、號誌及車輛禮讓情形</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請同學票選平時走得最快的路線，以票數判斷安全</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="此方案整合食物與照顧人力、低干擾觀察以及可比較的紀錄。" data-pages="第 18–21 頁">
+          <fieldset>
+            <legend>20. 班上想做一份紋白蝶照顧計畫，須兼顧週末供食、少干擾幼蟲，並能比較不同日期的變化。哪個組合最完整？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先向老師確認安全葉源並安排假日輪值，在箱外按日期記錄取食和生長</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 安排假日輪值，在箱外記錄羽化數量，其他階段只記下最後結果</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先確認葉源並輪值，每次拿出幼蟲比大小，月底再憑印象補記</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 平日在箱外按日期記錄，週末只在星期五一次放入較多葉片</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+      </details>
+      <div class="unit-body">
+        <p class="unit-summary">從自然萬物的生命韻律出發，認識人與自然共存、青春期身心變化與溝通、同理不同生命的挑戰，並學習守護自身安全。</p>
+        <div class="chapters">
+          <div class="chapter"><strong>序幕：萬物之眼</strong><span>自然地景與生命年齡</span></div>
+          <div class="chapter"><strong>衝突：共存的抉擇</strong><span>護樹與人本和諧共生</span></div>
+          <div class="chapter"><strong>蛻變：青春的軌跡</strong><span>接納成長與親子溝通</span></div>
+          <div class="chapter"><strong>同理：看見彼此的光</strong><span>尊重差異與無障礙同理</span></div>
+          <div class="chapter"><strong>尾聲：守護與珍寶</strong><span>交通安全與珍惜生命</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="unit2" class="unit-card u2">
+      <div class="unit-header">
+        <div class="unit-title-group">
+          <span class="unit-num">單元二</span>
+          <h2>合作我最行</h2>
+        </div>
+        <span class="unit-meta">16:9 電影動畫｜國語旁白＋同步字幕</span>
+      </div>
+      <div class="video-wrap">
+        <video controls preload="metadata" playsinline poster="./posters/unit2.jpg">
+          <source src="./videos/unit2.mp4" type="video/mp4" />
+          您的瀏覽器不支援 HTML5 影片播放。
+        </video>
+      </div>
+      <details class="unit-quiz">
+        <summary>互動練習（20 題）</summary>
+        <h3>中等題｜第 1–15 題</h3>
+        <form class="quiz-question" data-correct="④" data-explanation="活動的成功條件是高塔站立超過一分鐘。" data-pages="第 50 頁">
+          <fieldset>
+            <legend>1. 課文「聚紙為塔」活動中，哪項是判定高塔搭建成功的條件？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 每一張報紙都用完</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 每人都完成一段塔身</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 高塔的高度超過一公尺</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 高塔站立超過一分鐘</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="4F 可用來依序回顧事實、感受、發現與未來做法。" data-pages="第 67 頁">
+          <fieldset>
+            <legend>2. 課文回顧團隊活動的 4F，包含哪四項？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 目標、分工、成果、材料</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 事實、感受、發現、未來</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 目標、感受、發現、材料</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 事實、分工、成果、未來</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="分工要涵蓋完成共同任務所需的不同工作。" data-pages="第 48–49 頁">
+          <fieldset>
+            <legend>3. 園遊會一開始大家都搶著收錢，卻沒人補貨。這反映分工時忽略了什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 大家願意挑工作就能讓攤位順利運作</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 各項工作都需要有人負責，攤位才能運作</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 工作應全部交給動作最快的人</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 工作量相同就表示分工已經完善</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="統整不同意見並促成共識，是協調者的主要表現。" data-pages="第 52–53 頁">
+          <fieldset>
+            <legend>4. 安安在搭塔時把兩種互相衝突的意見整理成大家都能接受的做法。他主要扮演哪種角色？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 執行者</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 創新者</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 協調者</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 追隨者</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="掃地和消毒是分工，維持健康中心整潔才是共同目標。" data-pages="第 53–54 頁">
+          <fieldset>
+            <legend>5. 一人掃地拖地，另一人消毒桌面。哪一項是兩人的共同目標？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 決定誰先開始工作</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 把掃地和消毒分給不同的人</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 讓健康中心乾淨整潔</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 讓兩人都練習使用同一種清潔工具</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="兩個情境都顯示小傑善於觀察細節。" data-pages="第 56–57 頁">
+          <fieldset>
+            <legend>6. 小傑在淨灘時能找到細小垃圾，在桌球比賽時能觀察對手的弱點。兩件事最能看出他的哪項共同特質？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 能細心觀察並發現細節</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 能快速完成大量工作</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 擅長安排每個人的任務</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 擅長統整大家的意見</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="垃圾分類和清運是從共同目標推導出的具體任務。" data-pages="第 59–60 頁">
+          <fieldset>
+            <legend>7. 班級以「完成淨灘、為海洋環境盡一份心力」為目標。哪一項屬於達成目標的具體工作？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 把「大家一起保護海洋」寫成口號</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 分享自己為什麼在意海洋環境</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 確認撿拾的垃圾要如何分類和清運</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 把保護海洋視為全班的共同期待</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="依照能力分配對應的工作，可讓兩人都發揮長處並補足兩項需求。" data-pages="第 60–61 頁">
+          <fieldset>
+            <legend>8. 才藝表演要協調排練時間。小希擅長整合同學的時間，小誠擅長伴奏。哪一組分工最符合兩人的長處？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 兩人一起排時間，伴奏曲目交由大家輪流練</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 兩人一起伴奏，排練時間由大家臨時約</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 小希彙整時段，小誠練習伴奏</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 小希負責伴奏，小誠彙整時段</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="先釐清口令，再示範確認，可處理理解上的問題。" data-pages="第 62–63 頁">
+          <fieldset>
+            <legend>9. 小芸在舞蹈排練時常把口令「往左」理解成「往右」。哪種做法最能直接解決這個問題？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 告訴大家她練習得不夠，延長整組的練習時間</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 改和同學討論表演服裝，等下次再看口令</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 回家用原來理解的方式多練幾次</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請小老師示範方向，再做一次確認自己理解正確</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="列出與任務相關的共同標準，才能看出各方案的優缺點。" data-pages="第 62–63 頁">
+          <fieldset>
+            <legend>10. 班遊小組對搭公車或火車各有支持者，討論陷入僵局。哪個做法最能幫大家作決定？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 挑出最常搭乘其中一種車的同學，由他決定</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 請兩方各再找一項支持自己的理由，先擱置共同條件</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 輪流說明自己喜歡哪種交通工具，再由組長選</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 把票價、乘車時間和步行距離列出來一起比較</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="先確認缺口及作法再支援，可避免重做或重複分工。" data-pages="第 64 頁">
+          <fieldset>
+            <legend>11. 道具組缺人，兩天後就要演出。你自己的工作已完成。你怎麼做最能讓支援有效？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 直接做一批自己認為適合的道具，做好再帶去</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 詢問道具組還缺哪部分，學會做法再一起完成</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先接手一項工作，做完才對照道具組原定尺寸</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 告訴道具組可以找人幫忙，等演出當天再去問</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="先理解不同人的處境，再提出可共同討論的調整。" data-pages="第 65 頁">
+          <fieldset>
+            <legend>12. 淨灘同學因天氣炎熱需要休息，其他人覺得不公平。哪一句最能用建議代替批評？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 「大家會累，我們要不要輪流休息並調整分工？」</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 「我知道大家會累，休息過的人應該多撿一袋吧？」</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 「大家都很辛苦，原有分工和休息方式照舊吧。」</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 「想休息的人先說明理由，再由沒休息的人決定。」</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="途中檢視進度、找原因，才能在截止前修改策略。" data-pages="第 69 頁">
+          <fieldset>
+            <legend>13. 小組已在時程表列出今天要完成 6 件道具。發現做到一半只完成 1 件，下一步最適合做什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 只把未完成的件數寫下，分工及做法照舊</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 照原計畫繼續做，等截止後才統計成果</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先刪掉時程表上沒做完的項目，以免進度落後</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 確認卡住的工序，再調整人力或做法並追蹤進度</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="兩項條件一起改動，可比較整體結果，但無法分辨單項效果。" data-pages="第 51–53 頁">
+          <fieldset>
+            <legend>14. 搭塔第一次失敗，大家捲出的紙柱粗細不同。第二次先統一粗細再重分工，塔站得更久。哪個推論較合理？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 兩次用的都是紙柱，表示討論對結果沒有影響</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 結果顯示調整後有所改善，但無法只靠這兩次分辨哪項調整影響較大</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 粗細統一後比較穩，表示重分工一定沒有幫助</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 第二次站得更久，證明只要重分工就一定成功</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="單組按時完成但成果無法搭配，反映跨組協調不足。" data-pages="第 66–68 頁">
+          <fieldset>
+            <legend>15. 舞蹈、音樂和道具組都按時交件，合排時卻發現音樂段落不合舞步、道具也擋住走位。最可能共同缺少的是什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 各組在製作過程中互相確認交接需求</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 組長分別記錄各組的進度和完成日期</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 組員在期限前完成各自負責的部分</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 各組在工作前把任務分到個人</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <h3>進階題｜第 16–20 題</h3>
+        <form class="quiz-question" data-correct="④" data-explanation="觀察海濱是目標，騎車是方法，可根據安全條件替換方法。" data-pages="第 65 頁">
+          <fieldset>
+            <legend>16. 原定騎車是為了讓同學觀察海濱環境，大風使部分同學無法安全騎乘。哪種方案最能保留目標並兼顧安全？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 只讓敢騎的同學騎原路，其餘在集合處等候</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 仍走原車道，要求每個人只要騎慢一點</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 取消環境觀察，改在集合處討論原本的騎車分工</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 經老師確認安全後，改走避風步道並保留觀察任務</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="以實際負擔和可行時段協調，再檢視是否同時達成兩個目標。" data-pages="第 70–73 頁">
+          <fieldset>
+            <legend>17. 清潔隊輪值後，有一位同學常因時段衝突而比別人多掃。小組想維持每日清潔，也希望分配公平。哪一項處理最符合這兩個標準？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 請目前最熟悉工作的人繼續補班，再由大家口頭道謝</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 查核各人實際輪值和可配合時段，協議補班並一週後檢視</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 直接延用公布的輪值表，以表上次數相同作為公平依據</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 每天由當天有空的人自行報名，月底才統計是否漏掃</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="保留小傑的長處，讓支援者分擔前置作業，可兼顧速度與正確。" data-pages="第 56–57 頁">
+          <fieldset>
+            <legend>18. 園遊會的小傑算錢準確，但尖峰時段結帳容易排隊。班上要維持正確、加快流程，又只有一人可短暫支援。哪個安排最好？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 小傑核對金額，支援者負責整理隊伍和準備下一筆訂單</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 由支援者接手整個攤位，小傑離開到其他組幫忙</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 兩人各開一條隊伍，尖峰時省掉核對金額的步驟</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請小傑繼續包辦所有步驟，支援者記錄排隊人數</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="資料支持保留已改善進度的措施，再針對交接缺口補強。" data-pages="第 68–73 頁">
+          <fieldset>
+            <legend>19. 小組調整時程後，準時交件的次數增加，但缺席同學接手時仍不清楚工作做到哪裡。哪項後續調整最有依據？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 把準時交件當作唯一指標，繼續照現行方式做</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 延後全部期限，讓每人有更多時間待在教室</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 保留有效的時程表，再加上交接紀錄和下一步待辦</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 恢復舊時程，再要求每人額外練習報告</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="先確認相依要求，再用交件與合排檢查成果，最後安排修正。" data-pages="第 59–61、66–69 頁">
+          <fieldset>
+            <legend>20. 班上要在一週內完成表演，三組只有一次能同時到場的合排時間。哪份方案能整合分工、組間協調和進度查核？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先一起確認舞步、音樂和道具的交接需求，各組按期限交初稿，合排後分派修正工作</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 三組先共同投票決定表演風格，最後一天才各自確認成品是否完成</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 每天由組長回報各組工時，一起合排後直接演出，不留修正時間</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 各組先按自己的進度定稿，合排時才提出需要其他組配合的事項</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+      </details>
+      <div class="unit-body">
+        <p class="unit-summary">透過園遊會攤位與聚紙為塔挑戰，看見分工與合作的差異，學習辨識團隊六大角色、先處理心情再處理事情，打造共好舞台。</p>
+        <div class="chapters">
+          <div class="chapter"><strong>序幕：失衡的攤位</strong><span>只做喜歡的事導致停擺</span></div>
+          <div class="chapter"><strong>考驗：倒塌的報紙塔</strong><span>缺乏事前溝通與共識</span></div>
+          <div class="chapter"><strong>覺醒：六大拼圖歸位</strong><span>領導、協調、執行與補位</span></div>
+          <div class="chapter"><strong>心法：先處理心情</strong><span>肯定夥伴與具體建議</span></div>
+          <div class="chapter"><strong>尾聲：共好的舞台</strong><span>傾聽、彈性調整與團隊榮耀</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="unit3" class="unit-card u3">
+      <div class="unit-header">
+        <div class="unit-title-group">
+          <span class="unit-num">單元三</span>
+          <h2>永續服務情</h2>
+        </div>
+        <span class="unit-meta">16:9 電影動畫｜國語旁白＋同步字幕</span>
+      </div>
+      <div class="video-wrap">
+        <video controls preload="metadata" playsinline poster="./posters/unit3.jpg">
+          <source src="./videos/unit3.mp4" type="video/mp4" />
+          您的瀏覽器不支援 HTML5 影片播放。
+        </video>
+      </div>
+      <details class="unit-quiz">
+        <summary>互動練習（20 題）</summary>
+        <h3>中等題｜第 1–15 題</h3>
+        <form class="quiz-question" data-correct="②" data-explanation="先了解需求、做好準備，再服務、回顧並分享成果。" data-pages="第 106–107 頁">
+          <fieldset>
+            <legend>1. 依課文整理，服務學習的五個階段按什麼順序進行？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 準備→服務→觀察→省思→慶賀</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 觀察→準備→服務→省思→慶賀</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 準備→觀察→服務→慶賀→省思</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 觀察→服務→準備→省思→慶賀</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="慶賀包含分享服務成果和向提供服務機會的人或單位致謝。" data-pages="第 107 頁">
+          <fieldset>
+            <legend>2. 依課文的五個階段，分享服務成果並向提供機會的單位道謝，屬於哪一階段？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 服務</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 省思</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 準備</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 慶賀</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="服務仍有需要，小安也有意願，實際阻礙是時段衝突。" data-pages="第 80–81 頁">
+          <fieldset>
+            <legend>3. 小安喜歡為一年級說故事，但加入校隊後，練習時段與說故事重疊。這是哪一類無法持續服務的原因？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 時間不能配合</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 轉換服務環境</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 服務時遇到挫折</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 已無服務需求</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="觀察與訪查可確認目前的實際需要，作為決定服務工作的依據。" data-pages="第 82–85 頁">
+          <fieldset>
+            <legend>4. 哪個做法最能說明為什麼要先觀察和訪查，再決定如何服務？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 向圖書館確認缺什麼人力，再決定要協助導覽還是整理</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先找最多人願意做的工作，再請服務對象配合</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先參考去年做過的工作，把它當成今年的需求</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 先從自己做過的服務中選一項，再找能接受的單位</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="兩項都是生活中的服務，所需人力與分工程度不同。" data-pages="第 84–85 頁">
+          <fieldset>
+            <legend>5. 同學主動把圖書櫃的書歸位，與全班合作布置美展。哪個說法最接近課文的區分？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 前者屬校外服務，後者屬校內服務</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 前者是為自己服務，後者才算幫助學校</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 前者一人可做，後者有多項工作適合分工</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 前者一定要有志工隊，後者只要一位同學決定</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="課文將收取、登記和整理分給物資組，確認需求由聯絡組處理。" data-pages="第 89–91 頁">
+          <fieldset>
+            <legend>6. 在課文的物資募集方案中，哪組工作屬於物資組？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 收取、分類、登記品項和數量</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先向承辦單位確認實際需要的物品</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 和里長辦公室確認運送方式</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 設計海報並到各班發放宣傳單</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="服務能回應對方的需要，也能讓服務者練習與成長。" data-pages="第 104–105 頁">
+          <fieldset>
+            <legend>7. 阿澤教同學解數學題，自己也因此複習了觀念。這最能說明服務的哪個觀念？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 只有收到對方的謝禮，才能算有收穫</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 服務者能在付出的過程中有所學習</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 服務的主要目的是提高自己的分數</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 要等自己完全不會出錯，才能提供服務</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="服務內容應依服務對象的年齡與理解情況調整。" data-pages="第 86、88 頁">
+          <fieldset>
+            <legend>8. 圖書館委託班上做昆蟲書展導覽。低年級聽眾認識的昆蟲較少，哪個做法較能符合需求？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 沿用給家長的講稿，只縮短大家的發問時間</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 用熟悉的昆蟲作例子，安排簡短問答確認他們聽懂</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先準備禮物，導覽內容等聽眾到場再決定</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 先介紹昆蟲學的專有名詞，等參觀結束再問是否懂</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="先釐清品項、條件和期限，公告才能正確傳達需求。" data-pages="第 88–89 頁">
+          <fieldset>
+            <legend>9. 承辦單位只說「需要學用品」，班上要印公告。現在最應先做什麼？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先公布學用品都能捐，收完才向對方問能否使用</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先寫班上容易取得的品項，其餘由捐贈者決定</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 沿用去年的公告，只把負責人的姓名換掉</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 確認需要的品項、物品狀況及送達期限再公告</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="增能應對準實際工作，透過示範與練習補足器材操作能力。" data-pages="第 93–94 頁">
+          <fieldset>
+            <legend>10. 小明負責用麥克風導覽，但他沒操作過。哪個準備最能直接補足這項能力？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 讀更多昆蟲書，先把問答題準備得更充足</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 多背一遍導覽講稿，等開始時再研究器材</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 把麥克風列在資源表上，到場請觀眾幫忙檢查</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 請熟悉器材的人示範，自己再模擬操作一次</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="統一欄位及逐班核對，才可減少品項與件數的登記錯誤。" data-pages="第 95 頁">
+          <fieldset>
+            <legend>11. 募集的文具已分成鉛筆、橡皮擦和尺，但各班數量常被記錯。哪項調整能直接改善這個問題？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先幫各班貼上姓名，再照原本的方法估算件數</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 請各班改用相同大小的箱子，統計時只數箱子</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 統一登記欄位，逐班核對品項與件數後再裝箱</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 讓每組自行選擇分類方式，只記下最後的總重量</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="追蹤交付情形並蒐集需求端回饋，才能了解服務結果。" data-pages="第 99 頁">
+          <fieldset>
+            <legend>12. 班上交出募集物資後，想知道物資是否解決了服務對象的需求。哪個做法最合適？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 請參與同學分享最有成就感的經驗，推估受助者感受</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 將公布的募集數量與往年相比，用增加幅度判定是否足夠</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 記下班上參與人數，將人數當作問題是否解決的依據</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 向承辦單位了解發放情形，詢問是否有尚未滿足的需要</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="把維護環境融入每次使用公園的習慣，可用行動回應志工的付出。" data-pages="第 101–102、105 頁">
+          <fieldset>
+            <legend>13. 小杰想把對公園志工的感謝化成平時能做的事。哪個行動最具體且能持續？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 每次到公園把垃圾帶走，依設施告示使用場地</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 製作感謝卡後就改去別處活動，避免使用公園設施</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 參加一次淨溪，之後只在被提醒時收拾垃圾</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 把公園照片分享給同學，請別人維護，自己照舊</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="①" data-explanation="指出核對缺口造成日期錯誤及重印，才說明原因和影響。" data-pages="第 96 頁">
+          <fieldset>
+            <legend>14. 宣傳組把捐贈截止日寫錯，印了很多份才發現。紀錄只填了「重印花錢」。哪一項補充最能分析事件和影響的關係？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 因未對照承辦單位的日期，錯誤被印進宣傳單，必須重印</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 同學看到錯誤後很著急，我也覺得沮喪</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 下次請另一組同學一起參加討論</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 我們開完會做宣傳單，後來再次開會</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="甲回顧自己的技能改變，乙以對方回饋呈現服務效果。" data-pages="第 98–99、104 頁">
+          <fieldset>
+            <legend>15. 甲說「以前不會用表格，現在能分類統計」。乙說「館方回覆，低年級找到想借的書」。這兩則資料分別提供什麼證據？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 甲和乙都只能說明服務者感到快樂</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 甲說明服務者的技能成長，乙說明服務對象得到的幫助</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 甲和乙都只能說明活動參與人數增加</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 甲說明服務對象收到物資，乙說明服務者學會統計</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <h3>進階題｜第 16–20 題</h3>
+        <form class="quiz-question" data-correct="③" data-explanation="需求改變時，應重新確認並依可用人力調整服務計畫。" data-pages="第 88–90、99 頁">
+          <fieldset>
+            <legend>16. 圖書館原本請班上增加一場週五導覽，後來告知該時段沒有參觀班級，週三反而有兩班需要。班上週三可以調度一組。哪種做法最符合服務需求？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 等兩班都來圖書館後才詢問需求，再找當天空閒的人</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 改辦週五成果展，以照片讓大家看見原先的準備</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 和館方確認週三的對象與時段，改派一組並調整講稿</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 照原計畫辦週五場次，因為那是最早同意的工作</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="②" data-explanation="先保住確定可交付的份量，再在期限內增加符合條件的物品。" data-pages="第 89–91、95 頁">
+          <fieldset>
+            <legend>17. 承辦單位只收可用文具，且只剩一天可以整理。甲箱 20 件都已核對可用，乙箱 50 件尚未檢查。哪個決定最兼顧需求和期限？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 兩箱全部交出，請承辦單位自己分類和處理</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 先整理已核對的 20 件，再依剩餘時間篩檢乙箱，只送符合條件的物品</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 優先送出 50 件，以募集件數最多為達成目標的標準</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 等兩箱都清點完成再聯絡，即使可能超過約定期限</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="④" data-explanation="按聽眾需要調整資訊量，並再確認調整後的效果。" data-pages="第 96–100 頁">
+          <fieldset>
+            <legend>18. 書展導覽結束後，老師稱讚講稿清楚，但低年級說說明太長，家長希望保留完整資訊。哪個調整最能同時回應這些回饋？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 依老師的稱讚維持講稿，把滿意度調查移到成果分享後</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 將所有場次改用同一個短講，撤掉原來的補充資料</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 繼續用同一份完整講稿，只請低年級再耐心一點</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 保留完整資料給想深入的人，另做低年級短講並再蒐集回饋</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="依自己能負擔的時間安排固定服務，並和夥伴補足其他時段。" data-pages="第 100–104 頁">
+          <fieldset>
+            <legend>19. 小琪想照顧校園植栽，一週只有一個午休能參加。老師說平日要有人檢查盆土，假期也要先排人。哪一做法最可能持續？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 獨自認領整個學期，遇到沒空時就在前一次多澆水</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 下週每天都去，把接下來每週的安排留到當天再想</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 認領能固定到場的時段，和其他志工排平日及假期接手</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 只假期到校幫忙，平日要不要檢查等植栽出問題再說</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+        <form class="quiz-question" data-correct="③" data-explanation="此方案整合需求確認、可負擔的執行方式、結果追蹤與感謝。" data-pages="第 88、93、99、106–107 頁">
+          <fieldset>
+            <legend>20. 圖書館發現低年級常找不到主題書，班上每週能服務兩次。方案還要有成效檢查與感謝安排，哪份設計最完整？</legend>
+            <label><input type="radio" name="answer" value="①" required> <span>① 先問館員並安排輪值，服務後只計算志工出席人數，再分享值勤照片</span></label>
+            <label><input type="radio" name="answer" value="②"> <span>② 直接沿用去年指引，安排每週兩次輪值，回顧後感謝館員協助</span></label>
+            <label><input type="radio" name="answer" value="③"> <span>③ 先訪問低年級和館員，輪值用簡單指引協助找書，再查找書情形並向協助者致謝</span></label>
+            <label><input type="radio" name="answer" value="④"> <span>④ 先詢問低年級並檢查找書成效，之後每個午休都安排值勤並向館員道謝</span></label>
+          </fieldset>
+          <button type="submit">檢查答案</button>
+          <output role="status"></output>
+        </form>
+      </details>
+      <div class="unit-body">
+        <p class="unit-summary">從日常微小的善意出發，學習專業利他的準備與「觀察、準備、服務、省思、慶賀」五階段循環，讓班級永續服務樹持續發芽。</p>
+        <div class="chapters">
+          <div class="chapter"><strong>序幕：微小的起點</strong><span>生活周遭的伸手與善意</span></div>
+          <div class="chapter"><strong>準備：專業的利他</strong><span>確認合法文號與增能演練</span></div>
+          <div class="chapter"><strong>歷程：五階段循環</strong><span>觀察、準備、服務、省思、慶賀</span></div>
+          <div class="chapter"><strong>永續：班級服務樹</strong><span>日常善行匯聚與永續關懷</span></div>
+          <div class="chapter"><strong>尾聲：愛的循環</strong><span>施比受更有福的溫暖傳遞</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    國小六年級上學期綜合活動｜三單元重點整理動畫網頁
+  </footer>
+  <script>
+    document.querySelectorAll('.quiz-question').forEach((form) => {
+      const feedback = form.querySelector('output');
+
+      form.addEventListener('change', () => {
+        feedback.textContent = '';
+      });
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const { correct, explanation, pages } = form.dataset;
+        const correctOption = form.querySelector(`input[value="${correct}"]`);
+        const answerText = correctOption.labels[0].textContent.trim();
+        const result = form.elements.answer.value === correct ? '答對了。' : '這次答錯了。';
+
+        feedback.textContent = `${result}正確答案：${answerText}\n解析：${explanation}（課本${pages}）`;
+      });
+    });
+  </script>
+</body>
+</html>
